@@ -5,7 +5,7 @@
 ### Daniel Johnson
 
 # Research Question:
-### Is Health Information Exchange connectivity associated with more complete breast imaging records?
+### Among patients ages 40-74, is completing an annual wellness visit associated with being documented as up to date on breast cancer screening, after accounting for age, insurance, and rural or urban residence?
 
 # Project Description:
 ### Using the provided dataset, we will be assessing breast cancer screening performance, and recommend some strategies that could be used to improve these metrics. We will be presenting our analysis through tables, graphs, and a written recommendation summary.
