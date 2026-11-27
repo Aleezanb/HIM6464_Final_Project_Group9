@@ -179,7 +179,36 @@ run;
 ods text = "
 ^{style [fontweight=bold fontsize=14pt] EHR Data Validity Assessment}
 
-Write here
+Age and wellness visits that have been completed in the health system are 
+more likely to be captured on a consistent basis because the system
+records that information during patient registration and patient encounters.
+Screening and follow-up can be harder to verify when patients get their care
+outside of the health system. In our analysis, 78.8% of patients who completed
+a wellness visit were documented as upto date on screening, compared to 71.2%
+of those who did not. A wellness visit also gives the care team an opportunity
+to ask the patient if they've had a recent mammogram and update their chart.
+Some of the observed difference could therefore reflect more complete
+documentation. Also, if outside mammograms are missing more often for rural
+patients, the EHR could overstate the rural screening gap. The dataset 
+includes indicators for outside imaging and follow-up completion, but it lacks
+the dates and original imaging reports needed to independently verify whether
+screening and follow-up occurred on time.
+
+Missing images from prior mammograms can also affect what happens at the next 
+mammogram. Without previous images for comparison, a radiologist might call a 
+patient back to evaluate a finding that has been stable for years. That can
+mean additional testing, expense, travel, and anxiety for the patient. The 
+assigned Harvard case showed a more serious safety issue. The patient
+completed her mammogram, but the radiologist's recommendation for further
+testing remained in a draft; meanwhile, an automated letter told the patient 
+and her provider that the result was normal. Her breast cancer diagnosis was 
+delayed by 18 months. For leadership, the screening rates are useful for 
+identifying groups that warrant closer review. Checking outside imaging
+records and verifying follow-up after abnormal results would help determine
+where patients are missing care and where the organization is missing
+documentation.
+
+
 ";
 
 /*************************************************************************/
