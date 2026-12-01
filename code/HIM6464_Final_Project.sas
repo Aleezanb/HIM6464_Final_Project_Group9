@@ -276,7 +276,7 @@ Data Infrastructure Recommendations
 To improve organizational decision making, the following health informatics initiatives should be implemented:
 1.	Expand Health Information Exchange Participation
 •	Establish electronic connectivity with regional imaging centers and partner organizations.
-•	Automate importation of external mammography results into the EHR.
+•	Automate importation of external mammography results into the EHR
 2.	Implement Automated Preventive Care Dashboards
 •	Develop real time quality dashboards that identify patients overdue for screening.
 •	Create automated alerts for abnormal mammography findings requiring follow-up.
