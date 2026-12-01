@@ -218,13 +218,61 @@ documentation.
 ods text = "
 ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
 
-Include:
+"; Breast cancer remains a significant public health concern, and routine mammography screening is one of the most effective strategies for early detection and improved patient outcomes. Organizational quality reports indicate that breast cancer screening rates within the health system remain below desired performance targets and may vary across patient populations and geographic regions. Because of this, our consulting team was tasked with evaluating breast cancer screening performance, identifying potential disparities, assessing the quality and completeness of available electronic health record (EHR) data, and developing evidence based recommendations to improve screening outcomes.
+This analysis examined the relationship between annual wellness visit participation and breast cancer screening status among 500 patients between the ages of 40 and 74 years. Overall, 76.4% of patients were documented as current with recommended breast cancer screening, while 68.8% had completed an annual wellness visit. Patients who attended a wellness visit demonstrated higher screening adherence, with 78.8% documented as up to date compared with 71.2% among those who did not attend a wellness visit. Logistics further indicated that completion of an annual wellness visit was associated with greater odds of being current with breast cancer screening recommendations. Although this association did not achieve statistical significance, the results suggest that annual wellness visits may provide an important point of contact for promoting preventive care and encouraging completion of recommended breast cancer screening services.
+The article by Sprague et al. (2021) highlights several barriers that contribute to lower breast cancer screening rates among rural populations, including transportation challenges, limited access to specialty care, workforce shortages, and fragmented healthcare delivery. Similarly, the Harvard EHR case study demonstrated how failures in EHR communication and follow up processes can contribute to delayed cancer diagnoses and potential patient harm. Together, these findings underline the importance of improving access to preventive screening services while also ensuring the accuracy, completeness, and reliability of EHR quality measures. Such efforts are essential for supporting informed organizational decision making, improving patient outcomes, and advancing quality improvement initiatives.
 
-* Summary of findings
-* Recommended interventions
-* Data infrastructure recommendations
-* Metrics to monitor
-* Final recommendation
+Summary of Findings
+Statement of the Problem
+Breast cancer screening is a key preventive service that supports early identification of disease and improves treatment outcomes. Despite national screening recommendations, performance within this healthcare system has not consistently met organizational goals. Leadership expressed concerns regarding variations in screening rates across demographic and geographic populations, particularly among patients residing in rural communities. Because of this, our analytics team was asked to assess breast cancer screening performance, explore factors associated with screening completion, identify potential disparities, and evaluate the reliability of the available EHR data used for quality reporting.
+This assessment was informed by both the scientific literature and real world challenges associated with health information management. Sprague et al. (2021) identified several obstacles that negatively affect breast cancer screening in rural populations, including reduced access to healthcare services, transportation limitations, and challenges related to care coordination. In addition, the Harvard EHR case study illustrated how incomplete clinical information and breakdowns in follow up communication can contribute to delayed diagnoses and adverse patient outcomes. Together, these sources emphasize the importance of improving access to screening while ensuring that data used for quality measurement accurately reflects patient care.
+
+Primary Research Question
+Among patients aged 40 to 74 years within this healthcare system, is completion of an annual wellness visit associated with documented breast cancer screening status after controlling for age, insurance coverage, and place of residence?
+
+Major Findings
+A total of 500 patients were included in the analysis. Most patients were documented as current with breast cancer screening recommendations (76.4%), while 68.8% had completed an annual wellness visit. The study population consisted primarily of urban residents (66.0%), with rural patients accounting for 34.0% of the sample. Commercial insurance was the most common payer type, representing 49.2% of patients.
+Analysis revealed a positive relationship between annual wellness visit attendance and breast cancer screening status. Among patients who completed an annual wellness visit, 78.8% were documented as up to date on screening, compared with 71.2% of patients who had not completed a wellness visit. Logistics further demonstrated that patients who attended an annual wellness visit had approximately 1.5 times greater odds of being documented as current with breast cancer screening recommendations compared with those who did not attend a wellness visit. The results suggest that wellness visits may serve as an important mechanism for promoting preventive care and identifying patients who require cancer screening services.
+Overall, the findings support the value of annual wellness visits as a potential point of intervention for increasing breast cancer screening participation and improving preventive care delivery across the organization.
+
+Major Limitations of EHR-Derived Data
+Several limitations should be considered when interpreting these results. Screening examinations completed outside the healthcare system may not be captured within the organization's EHR, potentially resulting in patients being incorrectly classified as overdue for screening. Similarly, follow up imaging, diagnostic services, and specialist consultations obtained through external providers may not be reflected in the available dataset.
+The dataset also lacks information on several factors that may influence screening participation, including family history of breast cancer, access to transportation, socioeconomic conditions, education level, provider recommendations, and patient preferences. These factors may affect both wellness visit attendance and screening utilization, creating the potential for unmeasured confounding.
+Additionally, inaccuracies related to documentation practices, delayed record entry, and limited exchange of information between healthcare organizations may compromise the completeness of EHR based quality measures. As demonstrated in the Harvard case study, gaps in clinical documentation and communication can affect both organizational reporting and patient safety. Therefore, while the results offer valuable insight into breast cancer screening performance, they should be interpreted within the context of these inherent limitations.
+
+Recommended Interventions
+Intervention 1: Enhanced Patient Reminder and Recall Program
+Evidence from preventive care research demonstrates that automated reminders delivered through patient portals, text messaging, telephone calls, and mailed notifications improve compliance with recommended cancer screenings.
+Expected Benefits:
+•	Increased breast cancer screening rates
+•	Improved preventive care engagement
+•	Earlier detection of breast cancer
+•	Better organizational quality performance
+Intervention 2. Mobile Mammography and Rural Outreach Services
+The literature on rural breast cancer control identifies transportation barriers, travel distance, workforce shortages, and limited healthcare access as major contributors to lower screening participation among rural populations. Expanding mobile mammography services and rural outreach clinics can improve access to care.
+Expected Benefits:
+•	Improved screening participation among rural residents
+•	Reduced geographic disparities
+•	Increased early detection opportunities
+•	Improved equity in healthcare delivery
+Intervention 3. Health Information Exchange Integration and Follow-Up Monitoring
+Strengthening interoperability between healthcare organizations would improve capture of mammography studies performed outside the health system. Automated follow-up monitoring systems can also help ensure timely management of bugs or incidents.
+Expected Benefits:
+•	Improved data quality and reporting accuracy
+•	Reduced duplicate imaging procedures
+•	Better continuity of care
+•	Enhanced patient safety and reduced risk of delayed diagnosis
+
+Data Infrastructure Recommendations
+To improve organizational decision making, the following health informatics initiatives should be implemented:
+1.	Expand Health Information Exchange Participation
+•	Establish electronic connectivity with regional imaging centers and partner organizations.
+•	Automate importation of external mammography results into the EHR.
+2.	Implement Automated Preventive Care Dashboards
+•	Develop real time quality dashboards that identify patients overdue for screening.
+•	Create automated alerts for abnormal mammography findings requiring follow-up.
+These improvements will support more accurate reporting, stronger population health management, and improved quality improvement initiatives.
+
 ";
 
 /*************************************************************************/
@@ -234,13 +282,8 @@ Include:
 ods text = "
 ^{style [fontweight=bold fontsize=14pt] Executive Recommendation}
 
-Discuss the following 1-2 paragraphs:
-•	Why that AI platform was selected instead of the others
-•	What the AI did well
-•	What information was missing
-•	What information required verification
-•	Any potential inaccuracies
-•	Whether the output was appropriate for the audience
+For this project, ChatGPT was selected as the primary generative AI platform because it is particularly effective at generating organized, professional reports for leadership audiences. Compared with Microsoft Copilot and Claude, ChatGPT produced a structured executive summary that closely matched the format required for this assignment. The platform was useful for translating statistics and research evidence into language that would be understandable to the Chief Quality Officer and the Quality Improvement Committee. Because this project required both data interpretation and strategic recommendations, ChatGPT provided a strong starting point for drafting the executive recommendation. The AI-generated output performed well in organizing information into logical sections, summarizing the key findings, and proposing evidence based interventions. The recommendations regarding patient reminders, rural outreach programs, and health information exchange improvements aligned with the literature and quality improvement principles discussed throughout the course. 
+The output was also written in a professional tone appropriate for healthcare leadership. However, several important limitations were identified. The AI did not have direct access to the dataset and therefore could not independently verify descriptive statistics, logistics, odds ratios or confidence intervals. All findings required verification against the SAS output before being included in the final report. Additionally, the AI did not automatically account for all HER related limitations discussed in the Harvard case study and occasionally provided generalized recommendations that required modification to better reflect the organization's specific findings. Human review was necessary to ensure accuracy and appropriate interpretation of the results. Potential inaccuracies could arise if AI-generated content is accepted without validation, particularly when discussing statistical significance or drawing conclusions from incomplete data. Overall, the AI-generated output was appropriate for the intended executive audience because it provided a clear, concise summary and actionable recommendations. However, it functioned best as a drafting tool rather than a replacement for professional judgment, verification, and evaluation of the evidence.
 
 ";
 /*************************************************************************/
