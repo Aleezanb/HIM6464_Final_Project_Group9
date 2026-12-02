@@ -23,6 +23,7 @@ style=htmlblue;
 
 title;
 footnote;
+ods text = "Group 9 GitHub repository: https://github.com/Aleezanb/HIM6464_Final_Project_Group9";
 
 /*************************************************************************/
 /* PART 1: RESEARCH QUESTION                                         */
