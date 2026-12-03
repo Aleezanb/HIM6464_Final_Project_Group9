@@ -16,6 +16,7 @@ libname final "\\Client\C$\Users\bisze\Desktop\HIM6464\Final Project";
 /*************************************************************************/
 /* ODS HTML SETUP                                                       */
 /*************************************************************************/
+ods graphics on;
 
 ods html path="\\Client\C$\Users\bisze\Desktop\HIM6464\Final Project"
 file="Final_Project.html"
